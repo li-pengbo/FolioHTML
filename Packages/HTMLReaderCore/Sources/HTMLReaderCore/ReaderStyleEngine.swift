@@ -38,6 +38,7 @@ public enum ReaderStyleEngine {
                 overflow-x: hidden;
                 word-wrap: break-word;
                 overflow-wrap: break-word;
+                padding-bottom: max(76px, calc(env(safe-area-inset-bottom, 20px) + 52px));
             }
             img, video, canvas, svg, iframe {
                 max-width: 100% !important;

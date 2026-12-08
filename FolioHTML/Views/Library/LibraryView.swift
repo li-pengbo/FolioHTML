@@ -59,6 +59,7 @@ struct LibraryView: View {
             .navigationDestination(for: UUID.self) { documentID in
                 if let record = appState.document(for: documentID) {
                     ReaderView(appState: appState, documentID: record.id)
+                        .id(record.id)
                 } else {
                     ContentUnavailableView("文档不存在", systemImage: "exclamationmark.triangle")
                 }

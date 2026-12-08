@@ -9,6 +9,7 @@ struct ReaderView: View {
     let documentID: UUID
 
     @Environment(\.colorScheme) private var systemColorScheme
+    @Environment(\.scenePhase) private var scenePhase
 
     @State private var webController = ReaderWebController()
     @State private var isChromeVisible: Bool = true
@@ -134,6 +135,14 @@ struct ReaderView: View {
                 }
                 .onAppear {
                     wireWebControllerCallbacks(for: record.id)
+                }
+                .onDisappear {
+                    appState.flushPendingProgress()
+                }
+                .onChange(of: scenePhase) { _, newPhase in
+                    if newPhase != .active {
+                        appState.flushPendingProgress()
+                    }
                 }
                 .sheet(isPresented: $showAppearanceSheet) {
                     ReaderAppearanceSheet(appState: appState)

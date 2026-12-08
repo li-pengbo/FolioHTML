@@ -114,14 +114,36 @@ final class AppState {
         }
     }
 
+    private var pendingProgressSaveTask: Task<Void, Never>?
+    private var pendingProgressEntry: (id: UUID, progress: Double)?
+
     func updateReadingProgress(id: UUID, progress: Double) {
-        store.updateReadingProgress(id: id, progress: progress)
-        if let idx = documents.firstIndex(where: { $0.id == id }) {
-            documents[idx].readingProgress = min(max(progress, 0.0), 1.0)
+        let clamped = min(max(progress, 0.0), 1.0)
+        pendingProgressEntry = (id, clamped)
+        pendingProgressSaveTask?.cancel()
+        pendingProgressSaveTask = Task { @MainActor [weak self] in
+            try? await Task.sleep(for: .milliseconds(650))
+            guard !Task.isCancelled else { return }
+            self?.flushPendingProgress()
+        }
+    }
+
+    func flushPendingProgress() {
+        pendingProgressSaveTask?.cancel()
+        pendingProgressSaveTask = nil
+        guard let pending = pendingProgressEntry else { return }
+        pendingProgressEntry = nil
+        store.updateReadingProgress(id: pending.id, progress: pending.progress)
+        if let idx = documents.firstIndex(where: { $0.id == pending.id }) {
+            documents[idx].readingProgress = pending.progress
         }
     }
 
     func resetReadingProgress(id: UUID) {
+        if pendingProgressEntry?.id == id {
+            pendingProgressEntry = nil
+            pendingProgressSaveTask?.cancel()
+        }
         store.updateReadingProgress(id: id, progress: 0.0)
         reloadDocuments()
     }
