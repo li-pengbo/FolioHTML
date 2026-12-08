@@ -18,14 +18,18 @@ enum DocumentExportService {
 
     static func exportTemporaryPDF(from webView: WKWebView, title: String) async throws -> URL {
         let config = WKPDFConfiguration()
-        let pdfData = try await webView.createPDF(configuration: config)
+        let pdfData: Data = try await withCheckedThrowingContinuation { continuation in
+            webView.createPDF(configuration: config) { result in
+                continuation.resume(with: result)
+            }
+        }
 
         let sanitized = title
             .components(separatedBy: CharacterSet(charactersIn: "/:\\?%*|\"<>"))
             .joined(separator: "_")
         let fileName = (sanitized.isEmpty ? "Document" : sanitized) + ".pdf"
         let outputURL = FileManager.default.temporaryDirectory.appendingPathComponent(fileName)
-        try pdfData.write(to: outputURL, options: [.atomic])
+        try pdfData.write(to: outputURL, options: Data.WritingOptions.atomic)
         return outputURL
     }
 }
