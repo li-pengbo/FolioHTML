@@ -1,0 +1,161 @@
+{
+  "sourceLanguage" : "zh-Hans",
+  "strings" : {
+    "文库" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Library" } }
+      }
+    },
+    "搜索标题、文件名或摘要" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Search titles, filenames, or excerpts" } }
+      }
+    },
+    "暂无 HTML 文档" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No HTML Documents" } }
+      }
+    },
+    "导入浏览器保存的本地 HTML 网页、单文件归档或带图片资源的 HTML 文件夹，享受纯净流畅的原生阅读体验。" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Import saved local HTML pages, single-file archives, or HTML asset folders for a clean, native reading experience." } }
+      }
+    },
+    "导入 HTML 文件" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Import HTML Files" } }
+      }
+    },
+    "导入 HTML 文件…" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Import HTML Files…" } }
+      }
+    },
+    "导入 HTML 文件夹…" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Import HTML Folder…" } }
+      }
+    },
+    "导入文件夹" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Import Folder" } }
+      }
+    },
+    "查看示例指南" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Open Sample Guide" } }
+      }
+    },
+    "打开使用指南" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Open Welcome Guide" } }
+      }
+    },
+    "显示方式" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "View" } }
+      }
+    },
+    "列表视图" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "List" } }
+      }
+    },
+    "卡片视图" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Grid" } }
+      }
+    },
+    "排序依据" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Sort By" } }
+      }
+    },
+    "最近阅读" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Recent" } }
+      }
+    },
+    "标题名称" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Title" } }
+      }
+    },
+    "文件大小" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "File Size" } }
+      }
+    },
+    "目录" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Contents" } }
+      }
+    },
+    "外观与排版" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Appearance" } }
+      }
+    },
+    "主题背景" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Theme" } }
+      }
+    },
+    "自动" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Auto" } }
+      }
+    },
+    "纯白" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Paper" } }
+      }
+    },
+    "羊皮纸" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Sepia" } }
+      }
+    },
+    "静夜" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Night" } }
+      }
+    },
+    "字号与排版" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Typography" } }
+      }
+    },
+    "原版排版" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Original" } }
+      }
+    },
+    "优雅阅读" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Clean Reader" } }
+      }
+    },
+    "自适应屏幕宽度" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Fit Mobile Viewport" } }
+      }
+    },
+    "加载远程网络资源" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Load Remote Assets" } }
+      }
+    },
+    "在页面中查找" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Find in Page" } }
+      }
+    },
+    "完成" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Done" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
